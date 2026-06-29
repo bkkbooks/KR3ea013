@@ -1,0 +1,44 @@
+canonical_identifier: bkk:krp/KR3ea013/jc/v1/juan/4
+seq: 4
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 第四卷陰陽離合論至經絡論論經絡氣穴論以下論孔穴陰陽離合論太陽根起於至陰王冰注云至陰穴名在足小指黃注謂足大指考至陰之穴實在足小指外側黃注當是傳寫之訛太陽為開陽明為闔少陽為樞新校正云按九墟太陽為關陽明為闔少陽為樞故關折則肉節頹緩而暴病起矣故候暴病者取之太陽闔折則氣無所止息悸病起故悸者皆取之陽明樞折則骨搖而不能安於地故骨搖者取之少陽甲乙經同太陰為開厥陰為闔少陰為樞新校正云按九墟關折則倉廩無所輸隔洞隔洞者取之太陰闔折則氣施而善悲悲者取之厥陰樞折則脈有所結而不通不通者取之少陰甲乙經同血氣形志病生於咽嗌治之以甘藥舊本甘作百新校正云按甲乙經咽嗌作困竭百藥作甘藥太陰陽明論脾與胃以膜相連耳新校正云按太素作以募相逆楊上善云脾陰胃陽脾內胃外其性各異故相逆也脈解所謂甚則狂癲疾者癲舊本作巔王冰注云以其脈上額交巔上入絡腦還出其支別者從巔至耳上角故狂巔疾也按下文陽盡在上則巔疾之說較長黃氏蓋因靈樞經脈文而改之亦確有所據陽明脈解其脈血氣盛新校正云按甲乙經脈作肌皮部論陽明之陽名曰害蜚王冰注云蜚生化也害殺氣也殺氣行則生化弭故曰害蜚少陽之陽名曰樞持王冰注云樞謂樞要持謂執持太陽之陽名曰關樞王冰注云關司外動以靜鎮為事如樞之運則氣和平也少陰之陰名曰樞儒王冰注云儒順也守要而順陰陽開闔之用也新校正云甲乙經儒作檽心主之陰名曰害肩王冰注云心主脈入腋下氣不和則妨害肩腋之動運太陰之陰名曰關蟄王冰注云關閉蟄類使順行藏新校正云按甲乙經蟄作執氣府論胃脘以下至橫骨六寸半一黃注神闕氣海二穴王冰注神闕作臍中氣海作脖胦按神闕一名氣舍當臍中氣海一名脖胦挾臍下傍各五分至橫骨寸一黃注中注四滿氣穴大赫橫骨五穴王冰注中注同下四穴作髓府胞門陰關下極按四滿一名髓府氣穴一名胞門大赫一名陰關橫骨一名下極水熱穴論腎街十穴黃注作氣衝歸來水道大巨五陵王冰注氣衝作氣街五陵作外陵按氣街亦名氣衝外陵作五陵未詳
+  hash: sha256:d2f7b49e5ad77020c7c0378da81b1237f1e34c156b1f6a3444b3f7d73d3ccdb6
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3ea013_jc_004-d19.d5.h1s1}
+  - {type: 'tls:div-start', offset: 23, content: '', id: KR3ea013_jc_004-d19.d5d4, level: 3, head_text: 陰陽離合論}
+  - {type: 'tls:head', offset: 23, content: '', id: KR3ea013_jc_004-d19.d5.d4.h1s1}
+  - {type: 'tls:div-end', offset: 239, content: '', id: KR3ea013_jc_004-d19.d5d4}
+  - {type: 'tls:div-start', offset: 239, content: '', id: KR3ea013_jc_004-d19.d5d5, level: 3, head_text: 血氣形志}
+  - {type: 'tls:head', offset: 239, content: '', id: KR3ea013_jc_004-d19.d5.d5.h1s1}
+  - {type: 'tls:div-end', offset: 276, content: '', id: KR3ea013_jc_004-d19.d5d5}
+  - {type: 'tls:div-start', offset: 276, content: '', id: KR3ea013_jc_004-d19.d5d6, level: 3, head_text: 太陰陽明論}
+  - {type: 'tls:head', offset: 276, content: '', id: KR3ea013_jc_004-d19.d5.d6.h1s1}
+  - {type: 'tls:div-end', offset: 321, content: '', id: KR3ea013_jc_004-d19.d5d6}
+  - {type: 'tls:div-start', offset: 321, content: '', id: KR3ea013_jc_004-d19.d5d7, level: 3, head_text: 脈解}
+  - {type: 'tls:head', offset: 321, content: '', id: KR3ea013_jc_004-d19.d5.d7.h1s1}
+  - {type: 'tls:div-end', offset: 399, content: '', id: KR3ea013_jc_004-d19.d5d7}
+  - {type: 'tls:div-start', offset: 399, content: '', id: KR3ea013_jc_004-d19.d5d8, level: 3, head_text: 陽明脈解}
+  - {type: 'tls:head', offset: 399, content: '', id: KR3ea013_jc_004-d19.d5.d8.h1s1}
+  - {type: 'tls:div-end', offset: 419, content: '', id: KR3ea013_jc_004-d19.d5d8}
+  - {type: 'tls:div-start', offset: 419, content: '', id: KR3ea013_jc_004-d19.d5d9, level: 3, head_text: 皮部論}
+  - {type: 'tls:head', offset: 419, content: '', id: KR3ea013_jc_004-d19.d5.d9.h1s1}
+  - {type: 'tls:div-end', offset: 599, content: '', id: KR3ea013_jc_004-d19.d5d9}
+  - {type: 'tls:div-start', offset: 599, content: '', id: KR3ea013_jc_004-d19.d5d10, level: 3, head_text: 氣府論}
+  - {type: 'tls:head', offset: 599, content: '', id: KR3ea013_jc_004-d19.d5.d10.h1s1}
+  - {type: 'tls:div-end', offset: 719, content: '', id: KR3ea013_jc_004-d19.d5d10}
+  - {type: 'tls:div-start', offset: 719, content: '', id: KR3ea013_jc_004-d19.d5d11, level: 3, head_text: 水熱穴論}
+  - {type: 'tls:head', offset: 719, content: '', id: KR3ea013_jc_004-d19.d5.d11.h1s1}
+  - {type: 'tls:div-end', offset: 767, content: '', id: KR3ea013_jc_004-d19.d5d11}
+  - {type: 'tls:div-end', offset: 767, content: '', id: KR3ea013_jc_000-d19d5}
+  - {type: 'tls:div-start', offset: 767, content: '', id: KR3ea013_jc_000-d19d6, level: 2, head_text: 第五卷病論}
+metadata:
+  title: 素問懸解
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ea013.xml
+hash: sha256:d256858057c1351d06af805e9f8e99df012e2ad5d1093c5d6fefdce629217368

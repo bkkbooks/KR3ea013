@@ -1,0 +1,35 @@
+canonical_identifier: bkk:krp/KR3ea013/jc/v1/juan/5
+seq: 5
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 第五卷病論風論使人怢凓而不能食新校正云詳怢凓全元起本作失味甲乙經作解㑊痹論陽遭陰故為熱王本作故為痹熱新校正云遭甲乙經作乘寒則急舊本急皆作蟲王冰注云謂皮中如蟲行新校正云按甲乙經蟲作急痿論各以其時受氣舊本作各以其時受月王冰注云謂受氣時月也如肝王甲乙心王丙丁脾王戊己肺王庚辛腎王壬癸皆王氣法也時受月則正謂五臟受氣月也厥論前陰者宗筋之所聚王冰注云宗筋挾臍下合於陰器故云前陰者宗筋之所聚也新校正云按甲乙經作厥陰者眾筋之所聚全元起云前陰者厥陰也與王注義異亦是一說瘧論夫痎瘧皆生於風按說文痎二日一發瘧也顏之推云兩日一發之瘧今北方猶呼痎瘧二十五日下至骶骨二十六日入於脊內新校正云按全元起本二十五日作二十一日二十六日作二十二日甲乙經太素並同按王冰注云項以下至尾骶凡二十四節故日下一節二十五日下至骶骨二十六日入於脊內注於伏膂之脈也與全元起本及甲乙經太素不同當從王冰本為是按靈樞賊風作二十一日下至尾骶二十二日入脊內全楊皇甫諸家其說本此然王說為長
+  hash: sha256:cc0733aa7c147c3700075824485840929f3b5a6105a496cab0cec3f0c21b3361
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3ea013_jc_005-d19.d6.h1s1}
+  - {type: 'tls:div-start', offset: 5, content: '', id: KR3ea013_jc_005-d19.d6d2, level: 3, head_text: 風論}
+  - {type: 'tls:head', offset: 5, content: '', id: KR3ea013_jc_005-d19.d6.d2.h1s1}
+  - {type: 'tls:div-end', offset: 35, content: '', id: KR3ea013_jc_005-d19.d6d2}
+  - {type: 'tls:div-start', offset: 35, content: '', id: KR3ea013_jc_005-d19.d6d3, level: 3, head_text: 痹論}
+  - {type: 'tls:head', offset: 35, content: '', id: KR3ea013_jc_005-d19.d6.d3.h1s1}
+  - {type: 'tls:div-end', offset: 90, content: '', id: KR3ea013_jc_005-d19.d6d3}
+  - {type: 'tls:div-start', offset: 90, content: '', id: KR3ea013_jc_005-d19.d6d4, level: 3, head_text: 痿論}
+  - {type: 'tls:head', offset: 90, content: '', id: KR3ea013_jc_005-d19.d6.d4.h1s1}
+  - {type: 'tls:div-end', offset: 155, content: '', id: KR3ea013_jc_005-d19.d6d4}
+  - {type: 'tls:div-start', offset: 155, content: '', id: KR3ea013_jc_005-d19.d6d5, level: 3, head_text: 厥論}
+  - {type: 'tls:head', offset: 155, content: '', id: KR3ea013_jc_005-d19.d6.d5.h1s1}
+  - {type: 'tls:div-end', offset: 225, content: '', id: KR3ea013_jc_005-d19.d6d5}
+  - {type: 'tls:div-start', offset: 225, content: '', id: KR3ea013_jc_005-d19.d6d6, level: 3, head_text: 瘧論}
+  - {type: 'tls:head', offset: 225, content: '', id: KR3ea013_jc_005-d19.d6.d6.h1s1}
+  - {type: 'tls:div-end', offset: 411, content: '', id: KR3ea013_jc_005-d19.d6d6}
+  - {type: 'tls:div-end', offset: 411, content: '', id: KR3ea013_jc_000-d19d6}
+  - {type: 'tls:div-start', offset: 411, content: '', id: KR3ea013_jc_000-d19d7, level: 2, head_text: 第六卷}
+metadata:
+  title: 素問懸解
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ea013.xml
+hash: sha256:19f9050c9bc74116c7de06c169215d73ee7576b37613a4d94501883afc749109

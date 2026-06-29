@@ -1,0 +1,9 @@
+canonical_identifier: bkk:krp/KR3ea013/bkk/v1/markers/0
+seq: 0
+markers:
+  front: []
+  body:
+  - {type: punctuation, offset: 0, content: ［, id: KR3ea013_jc_000-bkkpn1}
+  - {type: punctuation, offset: 1, content: ］, id: KR3ea013_jc_000-bkkpn2}
+  back: []
+hash: sha256:74769e6308be25abefd46666925c34cf71ff3959717d9537a82a799467368fe2

@@ -1,0 +1,29 @@
+canonical_identifier: bkk:krp/KR3ea013/jc/v1/juan/8
+seq: 8
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 第八卷刺法調經論皮膚不收按全元起云不收不仁也甲乙經及太素云皮膚收無不字腠理閉塞玄府不通新校正云按甲乙經及太素無玄府二字凝則脈不通新校正云按甲乙經作腠理不通繆刺論韭葉原本皆作薤葉今依宋本改正以竹管吹其兩耳新校正云按陶隱居云吹其左耳極三度復吹其右耳三度也刺瘧熱止汗出其病難已宋本作熱止汗出難已新校正云按全元起本並甲乙經太素巢元方並作先寒後熱渴渴止汗出
+  hash: sha256:3e87042b656768a684b546c28ae57f81ff3669b520730e1b5722a2812282216e
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3ea013_jc_008-d19.d9.h1s1}
+  - {type: 'tls:div-start', offset: 5, content: '', id: KR3ea013_jc_008-d19.d9d2, level: 3, head_text: 調經論}
+  - {type: 'tls:head', offset: 5, content: '', id: KR3ea013_jc_008-d19.d9.d2.h1s1}
+  - {type: 'tls:div-end', offset: 77, content: '', id: KR3ea013_jc_008-d19.d9d2}
+  - {type: 'tls:div-start', offset: 77, content: '', id: KR3ea013_jc_008-d19.d9d3, level: 3, head_text: 繆刺論}
+  - {type: 'tls:head', offset: 77, content: '', id: KR3ea013_jc_008-d19.d9.d3.h1s1}
+  - {type: 'tls:div-end', offset: 125, content: '', id: KR3ea013_jc_008-d19.d9d3}
+  - {type: 'tls:div-start', offset: 125, content: '', id: KR3ea013_jc_008-d19.d9d4, level: 3, head_text: 刺瘧}
+  - {type: 'tls:head', offset: 125, content: '', id: KR3ea013_jc_008-d19.d9.d4.h1s1}
+  - {type: 'tls:div-end', offset: 173, content: '', id: KR3ea013_jc_008-d19.d9d4}
+  - {type: 'tls:div-end', offset: 173, content: '', id: KR3ea013_jc_000-d19d9}
+  - {type: 'tls:div-start', offset: 173, content: '', id: KR3ea013_jc_000-d19d10, level: 2, head_text: 第九卷雷公問}
+metadata:
+  title: 素問懸解
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ea013.xml
+hash: sha256:3266432950b5e92aeddaf5dc203f204896f6fdb21bc4cb39441b5b91a6d7f7f5

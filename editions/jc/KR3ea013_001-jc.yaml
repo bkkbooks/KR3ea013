@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR3ea013/jc/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 第一卷養生素問林億新校正云按王冰不解所以名素問之義及素問之名起於何代按隋書經籍志始有素問之名甲乙經序晉皇甫謐之文己云素問論病精辯王叔和西晉人撰脈經云出素問針經漢張仲景撰傷寒卒病論集云撰用素問是則素問之名著於隋志上見於漢代也自仲景以前無文可見莫得而知據今世所有之書則素問之名起漢世也所以名素問之義全元起有說云素者本也問者黃帝問岐伯也方陳性情之源五行之本故曰素問元起雖有此解義未甚明按乾鑿度云夫有形者生於無形故有太易有太初有太始有太素太易者未見氣也太初者氣之始也太始者形之始也太素者質之始也氣形質具而疴瘵由是萌生故黃帝問此太素質之始也素問之名義或由此上古天真論飲食有節起居有常不妄作勞新校正云按全元起注本云飲食有常節起居有常度不妄不作太素同楊上善云以理而取聲色芳味不妄視聽也循理而動不為分外之事視聽八達之外宋本八達作八遠王冰注云雖遠際八荒之外近在眉睫之內來幹我者吾必盡知之四氣調神論故身無苛病苛宋本作奇金匱真言論入通於心開竅於舌宋本及他本皆作開竅於耳王冰注云舌為心之官當言於舌舌用非竅故云耳也繆刺論曰手少陰之絡會於耳中義取此也按靈樞脈度五臟常內閱於上七竅也下云心氣通於舌心和則舌能知五味矣則正當作舌生氣通天論陰者藏精而起亟也王冰注云亟數也陰陽應象論燥傷皮毛熱勝燥宋本及他本皆作熱傷皮毛寒勝熱新校正云按太素作燥傷皮毛熱勝燥黃氏本此
+  hash: sha256:88e72aead234889fbf7d93ed18e53ab9c3bb8d71d35da241c2a1968620cebf09
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3ea013_jc_001-d19.d2.h1s1}
+  - {type: 'tls:div-start', offset: 5, content: '', id: KR3ea013_jc_001-d19.d2d2, level: 3, head_text: 素問}
+  - {type: 'tls:head', offset: 5, content: '', id: KR3ea013_jc_001-d19.d2.d2.h1s1}
+  - {type: 'tls:div-end', offset: 273, content: '', id: KR3ea013_jc_001-d19.d2d2}
+  - {type: 'tls:div-start', offset: 273, content: '', id: KR3ea013_jc_001-d19.d2d3, level: 3, head_text: 上古天真論}
+  - {type: 'tls:head', offset: 273, content: '', id: KR3ea013_jc_001-d19.d2.d3.h1s1}
+  - {type: 'tls:div-end', offset: 384, content: '', id: KR3ea013_jc_001-d19.d2d3}
+  - {type: 'tls:div-start', offset: 384, content: '', id: KR3ea013_jc_001-d19.d2d4, level: 3, head_text: 四氣調神論}
+  - {type: 'tls:head', offset: 384, content: '', id: KR3ea013_jc_001-d19.d2.d4.h1s1}
+  - {type: 'tls:div-end', offset: 399, content: '', id: KR3ea013_jc_001-d19.d2d4}
+  - {type: 'tls:div-start', offset: 399, content: '', id: KR3ea013_jc_001-d19.d2d5, level: 3, head_text: 金匱真言論}
+  - {type: 'tls:head', offset: 399, content: '', id: KR3ea013_jc_001-d19.d2.d5.h1s1}
+  - {type: 'tls:div-end', offset: 497, content: '', id: KR3ea013_jc_001-d19.d2d5}
+  - {type: 'tls:div-start', offset: 497, content: '', id: KR3ea013_jc_001-d19.d2d6, level: 3, head_text: 生氣通天論}
+  - {type: 'tls:head', offset: 497, content: '', id: KR3ea013_jc_001-d19.d2.d6.h1s1}
+  - {type: 'tls:div-end', offset: 517, content: '', id: KR3ea013_jc_001-d19.d2d6}
+  - {type: 'tls:div-start', offset: 517, content: '', id: KR3ea013_jc_001-d19.d2d7, level: 3, head_text: 陰陽應象論}
+  - {type: 'tls:head', offset: 517, content: '', id: KR3ea013_jc_001-d19.d2.d7.h1s1}
+  - {type: 'tls:div-end', offset: 562, content: '', id: KR3ea013_jc_001-d19.d2d7}
+  - {type: 'tls:div-end', offset: 562, content: '', id: KR3ea013_jc_000-d19d2}
+  - {type: 'tls:div-start', offset: 562, content: '', id: KR3ea013_jc_000-d19d3, level: 2, head_text: 第二卷}
+metadata:
+  title: 素問懸解
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ea013.xml
+hash: sha256:22562e98566403733adc31e562ff5f0bb4568a758309ce609659c445652bbbf8

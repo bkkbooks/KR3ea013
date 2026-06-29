@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR3ea013/jc/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 附校余偶識
+  hash: sha256:85577befc0d1b7eb37b5d44da4b69bc8251fbc5c0d043d9c7147532f9e8a7577
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3ea013_jc_000-d19.h1s1}
+  - {type: 'tls:div-start', offset: 5, content: '', id: KR3ea013_jc_000-d19d2, level: 2, head_text: 第一卷養生}
+metadata:
+  title: 素問懸解
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ea013.xml
+hash: sha256:e8d945a222a8fa4e4f1039734c01695f6a51421a159b1cdd9d0f7dd5745bfb4d

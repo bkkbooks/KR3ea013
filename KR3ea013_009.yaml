@@ -1,0 +1,29 @@
+canonical_identifier: bkk:krp/KR3ea013/jc/v1/juan/9
+seq: 9
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 第九卷雷公問疏五過論凡欲診病者必問飲食居處王冰注云飲食居處其有不同故問之也異法方宜論曰東方之域天地之所始生魚鹽之地海濱傍水其民食魚而嗜咸皆安其處美其食西方者金玉之域沙石之處天地之所收引其民陵居而多風水土剛強其民不衣而褐薦華食而脂肥北方者天地所閉藏之域其地高陵居風寒冰冽其民樂野處而乳食南方者天地所長養陽之所盛處其地下水土弱氛露之所聚其民嗜酸而食胕中央者其地平以濕天地所以生萬物也衆其民食雜而不勞由此則診病之道當先問焉故聖人雜合以法各得其所宜此之謂矣離絶菀結憂恐喜怒五臟空虛血氣離守工不能知何術之有王冰注云離謂離間親愛絶謂絶念所懷菀謂菀積思慮結謂結固余怨夫間親愛者魂遊絶所懷者意喪積所慮者神勞結餘怨者志苦憂愁者閉塞而不行恐懼者蕩憚而失守盛忿者迷惑而不治喜樂者憚散而不藏由是八者故五臟空虛血氣離守工不思曉又何言哉徵四失論精神不專志意不理外內相失故時疑殆王冰注云外謂色內謂脈然精神不專於循用志意不從於條理所謂粗略揆度失常故色脈相失而時自疑殆也解精微論夫疾風生乃能雨此之類也舊本作夫火疾風生新校正云按甲乙經無火字此蓋本甲乙經而正之也
+  hash: sha256:6ef5b2648d9997bb40a218f23dc5843efecfcf1c898653d5cdeea6c5b0e8608a
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3ea013_jc_009-d19.d10.h1s1}
+  - {type: 'tls:div-start', offset: 6, content: '', id: KR3ea013_jc_009-d19.d10d2, level: 3, head_text: 疏五過論}
+  - {type: 'tls:head', offset: 6, content: '', id: KR3ea013_jc_009-d19.d10.d2.h1s1}
+  - {type: 'tls:div-end', offset: 354, content: '', id: KR3ea013_jc_009-d19.d10d2}
+  - {type: 'tls:div-start', offset: 354, content: '', id: KR3ea013_jc_009-d19.d10d3, level: 3, head_text: 徵四失論}
+  - {type: 'tls:head', offset: 354, content: '', id: KR3ea013_jc_009-d19.d10.d3.h1s1}
+  - {type: 'tls:div-end', offset: 418, content: '', id: KR3ea013_jc_009-d19.d10d3}
+  - {type: 'tls:div-start', offset: 418, content: '', id: KR3ea013_jc_009-d19.d10d4, level: 3, head_text: 解精微論}
+  - {type: 'tls:head', offset: 418, content: '', id: KR3ea013_jc_009-d19.d10.d4.h1s1}
+  - {type: 'tls:div-end', offset: 462, content: '', id: KR3ea013_jc_009-d19.d10d4}
+  - {type: 'tls:div-end', offset: 462, content: '', id: KR3ea013_jc_000-d19d10}
+  - {type: 'tls:div-start', offset: 462, content: '', id: KR3ea013_jc_000-d19d11, level: 2, head_text: 第十卷運氣}
+metadata:
+  title: 素問懸解
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ea013.xml
+hash: sha256:a65c48057cc3892477b145918ecb457a5b237310aab00577aeb03c3063ec5e3c

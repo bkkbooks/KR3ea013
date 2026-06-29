@@ -1,0 +1,23 @@
+canonical_identifier: bkk:krp/KR3ea013/jc/v1/juan/12
+seq: 12
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 第十二卷運氣至真要大論盛者奪之汗者發之舊本作汗之下之蓋皆主盛者而言今作汗者發之於義無取當是傳寫之訛燥淫所勝平以苦濕新校正云濕當作溫補上治上制以緩補下治下制以急急則氣味厚緩則氣味薄王冰注云治上補上方迅急則止不住而迫下治下補下方緩慢則滋道路而力又微制急方而氣味薄則力與緩等制緩方而氣味厚則勢與急同
+  hash: sha256:099400891d8012ef374778e22b14cd9bcc484bd5bdcee006bf6677625c73ace5
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3ea013_jc_012-d19.d13.h1s1}
+  - {type: 'tls:div-start', offset: 6, content: '', id: KR3ea013_jc_012-d19.d13d2, level: 3, head_text: 至真要大論}
+  - {type: 'tls:head', offset: 6, content: '', id: KR3ea013_jc_012-d19.d13.d2.h1s1}
+  - {type: 'tls:div-end', offset: 146, content: '', id: KR3ea013_jc_012-d19.d13d2}
+  - {type: 'tls:div-end', offset: 146, content: '', id: KR3ea013_jc_000-d19d13}
+  - {type: 'tls:div-start', offset: 146, content: '', id: KR3ea013_jc_000-d19d14, level: 2, head_text: 第十三卷運氣}
+metadata:
+  title: 素問懸解
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ea013.xml
+hash: sha256:be3c2b3edbe06b0b03eed52b77fedd8aeb602ab5a7c8243daab1116b35543ff1
