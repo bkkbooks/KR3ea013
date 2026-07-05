@@ -150,7 +150,6 @@ markers:
   - {type: 'tls:seg', offset: 346, content: '', id: KR3ea013_jc_002-d19.d3.d7.p2s3}
   - {type: punctuation, offset: 350, content: ，, id: KR3ea013_jc_002-bkkpn68}
   - {type: 'tls:seg', offset: 350, content: '', id: KR3ea013_jc_002-d19.d3.d7.p2s4}
-  - {type: substitution, offset: 354, original: 絕, replacement: 絶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4557}}
   - {type: punctuation, offset: 357, content: 。, id: KR3ea013_jc_002-bkkpn69}
   - {type: xml-element, offset: 357, content: '', id: KR3ea013_jc_002-d19.d3.d7p2_end, name: p, role: close, attrs: {'xml:id': KR3ea013_jc_002-d19.d3.d7p2}}
   - {type: xml-element, offset: 357, content: '', id: KR3ea013_jc_002-d19.d3.d7p4, name: p, role: open, attrs: {'xml:id': KR3ea013_jc_002-d19.d3.d7p4}}
@@ -163,7 +162,6 @@ markers:
   - {type: 'tls:seg', offset: 377, content: '', id: KR3ea013_jc_002-d19.d3.d7.p4s3}
   - {type: punctuation, offset: 382, content: ，, id: KR3ea013_jc_002-bkkpn74}
   - {type: 'tls:seg', offset: 382, content: '', id: KR3ea013_jc_002-d19.d3.d7.p4s4}
-  - {type: substitution, offset: 388, original: 絕, replacement: 絶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4557}}
   - {type: punctuation, offset: 389, content: ，, id: KR3ea013_jc_002-bkkpn75}
   - {type: 'tls:seg', offset: 389, content: '', id: KR3ea013_jc_002-d19.d3.d7.p4s5}
   - {type: punctuation, offset: 390, content: 。, id: KR3ea013_jc_002-bkkpn76}
@@ -181,4 +179,4 @@ markers:
   - {type: punctuation, offset: 416, content: 。, id: KR3ea013_jc_002-bkkpn84}
   - {type: xml-element, offset: 416, content: '', id: KR3ea013_jc_002-d19.d3.d7p4_end, name: p, role: close, attrs: {'xml:id': KR3ea013_jc_002-d19.d3.d7p4}}
   back: []
-hash: sha256:4e38fcb9cd6cc353c1553d5ba6d8fc8ce4c44a435add0710e6594364d9b5fc9c
+hash: sha256:192f780c86326a9a12880b325db1ded1969c48ba4bef5ad3576cdf07db871203

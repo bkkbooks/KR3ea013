@@ -174,7 +174,6 @@ markers:
   - {type: xml-element, offset: 333, content: '', id: KR3ea013_jc_003-d19.d4.d3p12_end, name: p, role: close, attrs: {'xml:id': KR3ea013_jc_003-d19.d4.d3p12}}
   - {type: xml-element, offset: 338, content: '', id: KR3ea013_jc_003-d19.d4.d4p2, name: p, role: open, attrs: {'xml:id': KR3ea013_jc_003-d19.d4.d4p2}}
   - {type: 'tls:seg', offset: 338, content: '', id: KR3ea013_jc_003-d19.d4.d4.p2s1}
-  - {type: substitution, offset: 342, original: 絕, replacement: 絶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4557}}
   - {type: punctuation, offset: 345, content: 。, id: KR3ea013_jc_003-bkkpn75}
   - {type: xml-element, offset: 345, content: '', id: KR3ea013_jc_003-d19.d4.d4p2_end, name: p, role: close, attrs: {'xml:id': KR3ea013_jc_003-d19.d4.d4p2}}
   - {type: xml-element, offset: 345, content: '', id: KR3ea013_jc_003-d19.d4.d4p4, name: p, role: open, attrs: {'xml:id': KR3ea013_jc_003-d19.d4.d4p4}}
@@ -190,7 +189,6 @@ markers:
   - {type: 'tls:seg', offset: 363, content: '', id: KR3ea013_jc_003-d19.d4.d4.p4s4}
   - {type: punctuation, offset: 372, content: ，, id: KR3ea013_jc_003-bkkpn82}
   - {type: 'tls:seg', offset: 372, content: '', id: KR3ea013_jc_003-d19.d4.d4.p4s5}
-  - {type: substitution, offset: 379, original: 絕, replacement: 絶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4557}}
   - {type: punctuation, offset: 382, content: ，, id: KR3ea013_jc_003-bkkpn83}
   - {type: 'tls:seg', offset: 382, content: '', id: KR3ea013_jc_003-d19.d4.d4.p4s6}
   - {type: punctuation, offset: 387, content: 。, id: KR3ea013_jc_003-bkkpn84}
@@ -338,7 +336,6 @@ markers:
   - {type: xml-element, offset: 650, content: '', id: KR3ea013_jc_003-d19.d4.d7p12_end, name: p, role: close, attrs: {'xml:id': KR3ea013_jc_003-d19.d4.d7p12}}
   - {type: xml-element, offset: 650, content: '', id: KR3ea013_jc_003-d19.d4.d7p14, name: p, role: open, attrs: {'xml:id': KR3ea013_jc_003-d19.d4.d7p14}}
   - {type: 'tls:seg', offset: 650, content: '', id: KR3ea013_jc_003-d19.d4.d7.p14s1}
-  - {type: substitution, offset: 653, original: 頹, replacement: 頽, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4562}}
   - {type: punctuation, offset: 657, content: 。, id: KR3ea013_jc_003-bkkpn144}
   - {type: xml-element, offset: 657, content: '', id: KR3ea013_jc_003-d19.d4.d7p14_end, name: p, role: close, attrs: {'xml:id': KR3ea013_jc_003-d19.d4.d7p14}}
   - {type: xml-element, offset: 657, content: '', id: KR3ea013_jc_003-d19.d4.d7p16, name: p, role: open, attrs: {'xml:id': KR3ea013_jc_003-d19.d4.d7p16}}
@@ -347,7 +344,6 @@ markers:
   - {type: 'tls:seg', offset: 661, content: '', id: KR3ea013_jc_003-d19.d4.d7.p16s2}
   - {type: punctuation, offset: 662, content: 《, id: KR3ea013_jc_003-bkkpn146}
   - {type: punctuation, offset: 665, content: 》, id: KR3ea013_jc_003-bkkpn147}
-  - {type: substitution, offset: 665, original: 頹, replacement: 頽, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4562}}
   - {type: punctuation, offset: 670, content: 。, id: KR3ea013_jc_003-bkkpn148}
   - {type: xml-element, offset: 670, content: '', id: KR3ea013_jc_003-d19.d4.d7p16_end, name: p, role: close, attrs: {'xml:id': KR3ea013_jc_003-d19.d4.d7p16}}
   - {type: xml-element, offset: 670, content: '', id: KR3ea013_jc_003-d19.d4.d7p18, name: p, role: open, attrs: {'xml:id': KR3ea013_jc_003-d19.d4.d7p18}}
@@ -379,4 +375,4 @@ markers:
   - {type: punctuation, offset: 713, content: 。, id: KR3ea013_jc_003-bkkpn158}
   - {type: xml-element, offset: 713, content: '', id: KR3ea013_jc_003-d19.d4.d7p24_end, name: p, role: close, attrs: {'xml:id': KR3ea013_jc_003-d19.d4.d7p24}}
   back: []
-hash: sha256:33f72a3a24477353aec816d38aa3f54bfd0196a7539d41f66cd1ade51d285529
+hash: sha256:ebce0acd043c39c379689862bfeda299f6e1ac488b2c8bad184000be153b864e
